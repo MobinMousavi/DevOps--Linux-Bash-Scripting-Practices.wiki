@@ -1,0 +1,4 @@
+Welcome to the DevOps--Linux-Bash-Scripting-Practices wiki!
+
+Practice number 1:
+Write a program that gets a number and compares with 10(lower,upper or equal than) then prints the result.
